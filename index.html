@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Study Timer</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="timer.js" defer></script>
+</head>
+<body>
+  <main class="timer">
+    <h1>Study Timer</h1>
+    <p>Concentre-toi, puis prends une pause.</p>
+    <fieldset id="settings">
+      <legend>Durées en minutes</legend>
+      <label>Travail <input id="work" type="number" min="1" max="120" value="25" required></label>
+      <label>Pause <input id="rest" type="number" min="1" max="60" value="5" required></label>
+    </fieldset>
+    <p id="phase">Travail</p>
+    <div id="display" role="timer" aria-label="Temps restant">25:00</div>
+    <div class="actions">
+      <button id="toggle" type="button">Démarrer</button>
+      <button id="reset" type="button">Réinitialiser</button>
+    </div>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+</body>
+</html>
